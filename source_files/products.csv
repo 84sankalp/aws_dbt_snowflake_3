@@ -1,0 +1,4 @@
+product_id,product_name,category,price,created_at
+P101,Mobile,Electronics,500,2026-04-10
+P102,Laptop,Electronics,1200,2026-04-10
+P103,Headphones,Accessories,200,2026-04-10

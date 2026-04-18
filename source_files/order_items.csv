@@ -1,0 +1,5 @@
+order_item_id,order_id,product_id,quantity,price,created_at
+OI1,O1001,P101,2,250,2026-04-13
+OI2,O1002,P102,1,1200,2026-04-13
+OI3,O1003,P103,4,200,2026-04-13
+OI4,O1004,P101,3,500,2026-04-13

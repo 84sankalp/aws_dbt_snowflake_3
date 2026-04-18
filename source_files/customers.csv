@@ -1,0 +1,5 @@
+customer_id,customer_name,email,city,state,country,customer_since,created_at,updated_at
+C001,Arjun Mehta,arjun@gmail.com,Mumbai,MH,India,2022-01-01,2026-04-13,2026-04-13
+C002,Neha Sharma,neha@gmail.com,Delhi,DL,India,2022-02-10,2026-04-13,2026-04-13
+C003,Rahul Verma,rahul@gmail.com,Bangalore,KA,India,2022-03-15,2026-04-13,2026-04-13
+C004,Priya Singh,priya@gmail.com,Pune,MH,India,2022-04-20,2026-04-13,2026-04-13

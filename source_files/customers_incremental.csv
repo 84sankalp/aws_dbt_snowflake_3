@@ -1,0 +1,3 @@
+customer_id,customer_name,email,city,state,country,customer_since,created_at,updated_at
+C005,Amit Joshi,amit@gmail.com,Nagpur,MH,India,2023-01-01,2026-04-16,2026-04-16
+C001,Arjun Mehta Updated,arjun@gmail.com,Mumbai,MH,India,2022-01-01,2026-04-13,2026-04-17

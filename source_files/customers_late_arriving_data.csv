@@ -1,0 +1,2 @@
+customer_id,customer_name,email,city,state,country,customer_since,created_at,updated_at
+C006,Late User,late@gmail.com,Jaipur,RJ,India,2021-01-01,2026-04-10,2026-04-10

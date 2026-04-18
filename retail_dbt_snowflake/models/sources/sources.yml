@@ -1,0 +1,9 @@
+sources:
+  - name: staging
+    database: retail  
+    schema: staging  
+    tables:
+      - name: customers
+      - name: products
+      - name: orders
+      - name: order_items
