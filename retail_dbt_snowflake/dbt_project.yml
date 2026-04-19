@@ -38,3 +38,8 @@ models:
 
     example:
       +enabled: false
+
+    bronze:
+      +materialized: incremental
+      +schema: bronze
+
