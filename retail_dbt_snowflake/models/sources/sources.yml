@@ -1,7 +1,7 @@
 sources:
-  - name: staging
+  - name: landing
     database: retail  
-    schema: staging  
+    schema: landing  
     tables:
       - name: customers
       - name: products
