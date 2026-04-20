@@ -50,3 +50,7 @@ models:
     gold:
       +materialized: table
       +schema: gold
+
+seeds:
+  retail_dbt_snowflake:
+    +schema: seed
